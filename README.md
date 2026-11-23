@@ -14,9 +14,10 @@ recorded, preserving information and data without compressing or rewriting facts
 ## Structure
 
 - `pages/` — one summary file per linked page, named by category and index.
-- `tracking-<category>.md` — per-category tracking file listing the linked pages
-  and their status.
-- `tracking-index.md` — master index of all categories and pages.
+- `tracking/` — tracking files:
+  - `tracking-<category>.md` — per-category tracking file listing the linked
+    pages and their status.
+  - `tracking-index.md` — master index of all categories and pages.
 
 ## Categories
 
